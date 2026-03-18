@@ -1,0 +1,43 @@
+======================================================================
+COMPREHENSIVE MODEL COMPARISON REPORT
+======================================================================
+
+TASK 2 - Simple Linear Regression (House Age):
+  RMSE: 12.8532  |  MAE: 10.6212  |  R²: 0.0152
+
+TASK 3 - Simple Linear Regression (MRT Distance):
+  RMSE: 8.7945  |  MAE: 6.9210  |  R²: 0.5390
+
+TASK 3 - Simple Linear Regression (Convenience Stores):
+  RMSE: 10.0865  |  MAE: 8.3455  |  R²: 0.3935
+
+TASK 4 - Multiple Linear Regression (All Features):
+  RMSE: 7.3893  |  MAE: 5.4180  |  R²: 0.6745
+
+======================================================================
+ANALYSIS & INTERPRETATION
+======================================================================
+
+Best Simple Model: MRT Distance
+  RMSE: 8.7945, R²: 0.5390
+
+Multiple Regression vs Best Simple Model:
+  RMSE Improvement: 15.98%
+  R² Improvement: 25.15%
+
+Conclusion:
+The Multiple Linear Regression model significantly outperforms all
+simple regression models. This is because:
+
+1. It captures relationships between ALL features and house price
+   simultaneously, not just one feature at a time.
+
+2. It accounts for combined effects of multiple factors that
+   influence real estate prices together (location, age, amenities).
+
+3. It reduces prediction error significantly by considering the
+   multivariate nature of real estate pricing.
+
+4. Real-world scenarios: House prices are determined by multiple
+   attributes working together, making multivariate models more
+   realistic and accurate.

@@ -1,0 +1,34 @@
+======================================================================
+TASK 4: MULTIPLE LINEAR REGRESSION (ALL FEATURES)
+======================================================================
+
+Regression Equation:
+Price = -0.005617 * No + 
+        5.407435 * X1 transaction date + 
+        -0.267828 * X2 house age + 
+        -0.004815 * X3 distance to the nearest MRT station + 
+        1.081144 * X4 number of convenience stores + 
+        226.048799 * X5 latitude + 
+        -30.125491 * X6 longitude + 
+        -12824.256570
+
+Feature Coefficients:
+----------------------------------------------------------------------
+No                                           :  -0.005617
+X1 transaction date                          :   5.407435
+X2 house age                                 :  -0.267828
+X3 distance to the nearest MRT station       :  -0.004815
+X4 number of convenience stores              :   1.081144
+X5 latitude                                  : 226.048799
+X6 longitude                                 : -30.125491
+Intercept                                    : -12824.256570
+
+======================================================================
+Model Performance on Test Set:
+======================================================================
+  RMSE (Root Mean Squared Error): 7.3893
+  MAE (Mean Absolute Error):      5.4180
+  R² (R-squared):                 0.6745
+
+Training samples: 331
+Testing samples:  83

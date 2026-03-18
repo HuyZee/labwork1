@@ -1,0 +1,13 @@
+======================================================================
+TASK 2: SIMPLE LINEAR REGRESSION (HOUSE AGE)
+======================================================================
+
+Regression Equation: Price = -0.2598 * Age + 42.8829
+
+Model Performance on Test Set:
+  RMSE (Root Mean Squared Error): 12.8532
+  MAE (Mean Absolute Error):      10.6212
+  R² (R-squared):                 0.0152
+
+Training samples: 331
+Testing samples:  83

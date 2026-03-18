@@ -1,0 +1,26 @@
+======================================================================
+TASK 3: CORRELATION ANALYSIS
+======================================================================
+
+Correlation of each feature with House Price:
+----------------------------------------------------------------------
+Y house price of unit area                   :  1.0000
+X4 number of convenience stores              :  0.5710
+X5 latitude                                  :  0.5463
+X6 longitude                                 :  0.5233
+X1 transaction date                          :  0.0875
+No                                           : -0.0286
+X2 house age                                 : -0.2106
+X3 distance to the nearest MRT station       : -0.6736
+
+======================================================================
+SELECTED FEATURES FOR SIMPLE REGRESSION:
+======================================================================
+
+Feature 1: X3 distance to the nearest MRT station
+  Correlation: -0.6736
+  Reason: Strong negative correlation - closer to MRT = higher price
+
+Feature 2: X4 number of convenience stores
+  Correlation: 0.5710
+  Reason: Positive correlation - more stores = higher price

@@ -1,0 +1,13 @@
+======================================================================
+TASK 3 - FEATURE 2: SIMPLE LINEAR REGRESSION (CONVENIENCE STORES)
+======================================================================
+
+Regression Equation: Price = 2.5774 * Stores + 27.7082
+
+Model Performance on Test Set:
+  RMSE (Root Mean Squared Error): 10.0865
+  MAE (Mean Absolute Error):      8.3455
+  R² (R-squared):                 0.3935
+
+Training samples: 331
+Testing samples:  83

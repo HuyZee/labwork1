@@ -1,0 +1,13 @@
+======================================================================
+TASK 3 - FEATURE 1: SIMPLE LINEAR REGRESSION (MRT DISTANCE)
+======================================================================
+
+Regression Equation: Price = -0.007410 * Distance + 46.2427
+
+Model Performance on Test Set:
+  RMSE (Root Mean Squared Error): 8.7945
+  MAE (Mean Absolute Error):      6.9210
+  R² (R-squared):                 0.5390
+
+Training samples: 331
+Testing samples:  83
